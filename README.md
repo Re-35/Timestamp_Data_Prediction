@@ -20,7 +20,7 @@ Pipeline folder - contains a pipeline for handling the new datasets and creating
 
 # Lessons Learned:
 - After testing different ML model in last project and reading some searches that highlights the ensemble learning algorithms can catch the patterns and handle this type better than others. So, I chosen XGBOOST model.
-![Search link](https://www.analyticsvidhya.com/blog/2024/01/xgboost-for-time-series-forecasting/)
+[Search link](https://www.analyticsvidhya.com/blog/2024/01/xgboost-for-time-series-forecasting/)
 - Time-series data are sensitive for order, they must arranged with corrected order before doing any process or clean.
 - Handling missing values is similar to other data types.
 - For creating features for ML model, we needed to fetch some inspections from last records for current record using shift, rolling, and lag by calculate the mean (if data has natural distribution), standard deviation, and median (if data hasn't natural distribution) - Can tell this is The **golden rule** for analysis and predict time-series data.
