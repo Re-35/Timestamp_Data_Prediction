@@ -11,10 +11,10 @@ The project focused on how to deal, clean, and create features for ML models to 
 <br><br>
 
 ### What Was Done:
-3 Files.
-Google Colab file - contains basic train to understand how to deal with time-series data -> final results is predictive model for machine fail.
-Databricks file - contains similar code to Colab, but here used Pyspark framework to handle larger dataset than used in Colab with get benefits from windows and partitions.
-Pipeline folder - contains a pipeline for handling the new datasets and creating model can predict fails.
+**3 Files:** <br>
+- Google Colab file - contains basic train to understand how to deal with time-series data -> final results is predictive model for machine fail.
+- Databricks file - contains similar code to Colab, but here used Pyspark framework to handle larger dataset than used in Colab with get benefits from windows and partitions.
+- Pipeline folder - contains a pipeline for handling the new datasets and creating model can predict fails.
 
 ---
 
